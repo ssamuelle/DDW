@@ -2,6 +2,9 @@
 import AppHeader from './components/AppHeader.vue'
 import InfoBox from './components/InfoBox.vue'
 import AppFooter from './components/AppFooter.vue'
+import CounterCard from './components/CounterCard.vue'
+import AppForms from './components/AppForms.vue'
+
 
 const tyzden = [
   { nazov: 'Pondelok', popis: 'Začiatok týždňa a plánovanie úloh.', trieda: 'modra' },
@@ -14,17 +17,22 @@ const tyzden = [
 
 
 <template>
-  <div>
-    <AppHeader />
-    <main>
-        <InfoBox
-          v-for="den in tyzden"
-          :key="den.nazov"
-          :title="den.nazov"
-          :description="den.popis"
-          :trieda="den.trieda"
-        />
-      </main>
+<div>
+
+  <AppForms />
+
+  <AppHeader />
+  <CounterCard title = "Splnené úlohy" />
+  <CounterCard title="Vypité Kávy" />
+  <main>
+      <InfoBox
+        v-for="den in tyzden"
+        :key="den.nazov"
+        :title="den.nazov"
+        :description="den.popis"
+        :trieda="den.trieda"
+      />
+    </main> 
 
     <AppFooter />
   </div>

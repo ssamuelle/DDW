@@ -4,11 +4,11 @@ import CurrentDate from './CurrentDate.vue'
 
 <template>
   <header>
-    <h1>DDW4</h1>
+    <h1>DDW</h1>
     <nav>
       <a href="#">Domov</a>
-      <a href="#">O nás</a>
-      <a href="https://www.instagram.com/matusgrivalsky/">Kontakt</a>
+      <a href="https://spseke.sk">O nás</a>
+      <a href="https://www.instagram.com/madisonbeer/">Môj Instagram</a>
     </nav>
 
     <CurrentDate />
